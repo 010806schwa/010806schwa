@@ -2,6 +2,8 @@
   <img src="./assets/profile-banner.svg" alt="010806schwa · Research &amp; writing" width="1200">
 </p>
 
+<h2 align="center">👨🏻‍💻 &nbsp;About Me</h2>
+
 <p align="center">读论文、做深度学习实验，也写工具来记录写作进度。</p>
 
 <p align="center">
