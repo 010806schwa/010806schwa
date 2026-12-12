@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">010806schwa</title>
+  <desc id="desc">Research and writing, with a schwa symbol on a teal graph-paper background.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101e29"/>
+      <stop offset="1" stop-color="#123836"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#8bcabd" stroke-opacity=".16"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="320" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#background)"/>
+    <path d="M731 0h469v320H547z" fill="url(#grid)"/>
+    <path d="M732 0 547 320" stroke="#97e5ce" stroke-opacity=".21" stroke-width="2"/>
+    <path d="M0 295h530" stroke="#97e5ce" stroke-opacity=".27"/>
+    <circle cx="948" cy="160" r="113" fill="#142e34" stroke="#70bcb0" stroke-opacity=".55"/>
+    <circle cx="948" cy="160" r="94" fill="none" stroke="#70bcb0" stroke-opacity=".42" stroke-dasharray="3 7"/>
+    <path d="M820 160h256m-128-128v256" stroke="#70bcb0" stroke-opacity=".31"/>
+    <circle cx="1061" cy="160" r="4" fill="#d9ed9a"/>
+    <circle cx="948" cy="47" r="4" fill="#d9ed9a"/>
+    <text x="948" y="204" text-anchor="middle" font-family="Georgia, serif" font-size="150" fill="#ddf9eb">ə</text>
+    <path d="M76 66h58" stroke="#d9ed9a" stroke-width="4" stroke-linecap="round"/>
+    <text x="76" y="163" font-family="system-ui, sans-serif" font-size="74" font-weight="750" letter-spacing="-2" fill="#f2fbf6">010806schwa</text>
+    <text x="80" y="219" font-family="system-ui, sans-serif" font-size="27" fill="#bce1d2">Research &amp; writing</text>
+  </g>
+</svg>
